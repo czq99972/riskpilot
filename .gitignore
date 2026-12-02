@@ -1,0 +1,11 @@
+node_modules/
+data/
+dist/
+.env
+.env.*
+!.env.example
+*.tar.gz
+.DS_Store
+.idea/
+.openai/
+/docs/会话问答记录.md

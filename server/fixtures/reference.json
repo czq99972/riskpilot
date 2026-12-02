@@ -1,0 +1,3262 @@
+{
+  "sources": [
+    {
+      "file": "场景一-临时用电模拟数据样例xlsx.xlsx",
+      "sha256": "1a5177efb9829332cffea016b61c84a78d5b77f72594361c9cec2ce92d72cfc9"
+    },
+    {
+      "file": "疑似临代正电量曲线模拟数.xlsx",
+      "sha256": "e2bd1218ed9f099ae95873faffefcb10a0d08054cc3496152fefd5dce9fa0fd9"
+    }
+  ],
+  "rules": [
+    [
+      "临电逾期异常稽查规则（主题1）",
+      "每月筛查营销业务所有用电性质为装表临时用电或者无表临时用电的用户，剔除销户用户： 临时用电到期日期早于当前时间的用户进行稽查监控；"
+    ],
+    [
+      "疑似临代正异常稽查规则（主题2）",
+      "每月筛查营销业务所有用电性质为装表临时用电或者无表临时用电的用户，剔除销户用户： 临时用电合同到期日期不小于当前日期的用户， 1.筛查其中最后一次送电完成与当前时间的差值超过3年（变量），运行容量大于等于315kVA（变量），且近三月电量之和大于运行容量乘450小时的用户（可能为居民聚合用电、商业用电）。 2.筛查临时用电户下每天凌晨2点到5点有用电量且三小时电量之和大于日平均电量的0.3(变量)且大于50kw(变量)的天数多余5天（夜间持续高负荷，可能为夜间经营、生产等商业用电行为）"
+    ]
+  ],
+  "anomalies": [
+    {
+      "row": 2,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 500,
+      "operatingCapacity": 500,
+      "quarterKwh": 46843,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2023-04-13 00:00:00",
+      "contractEnd": "2026-09-18 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 3,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 2520,
+      "operatingCapacity": 2520,
+      "quarterKwh": 381367,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2025-11-02 09:04:39",
+      "contractEnd": "2026-10-31 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 4,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 400,
+      "operatingCapacity": 400,
+      "quarterKwh": 1494,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2015-01-13 00:00:00",
+      "contractEnd": "2026-10-17 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 5,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 315,
+      "operatingCapacity": 315,
+      "quarterKwh": 0,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2019-03-15 00:00:00",
+      "contractEnd": "2026-10-29 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 6,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 630,
+      "operatingCapacity": 630,
+      "quarterKwh": 0,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2020-04-27 00:00:00",
+      "contractEnd": "2026-10-27 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 7,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 1260,
+      "operatingCapacity": 1260,
+      "quarterKwh": 0,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2020-05-09 00:00:00",
+      "contractEnd": "2026-08-14 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 8,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 315,
+      "operatingCapacity": 315,
+      "quarterKwh": 8272,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2016-02-05 00:00:00",
+      "contractEnd": "2026-10-26 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 9,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 400,
+      "operatingCapacity": 400,
+      "quarterKwh": 1500,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2024-01-18 00:00:00",
+      "contractEnd": "2028-01-16 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 10,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 400,
+      "operatingCapacity": 400,
+      "quarterKwh": 39050,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2024-11-01 18:14:10",
+      "contractEnd": "2026-10-31 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 11,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 200,
+      "operatingCapacity": 200,
+      "quarterKwh": 60231,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2024-06-14 12:54:40",
+      "contractEnd": "2026-10-17 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 12,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 1880,
+      "operatingCapacity": 1880,
+      "quarterKwh": 0,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2023-06-02 00:00:00",
+      "contractEnd": "2026-07-14 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 13,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 800,
+      "operatingCapacity": 800,
+      "quarterKwh": 0,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2018-05-17 00:00:00",
+      "contractEnd": "2026-10-21 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 14,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流380V",
+      "contractCapacity": 40,
+      "operatingCapacity": 40,
+      "quarterKwh": 0,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2025-09-26 00:00:00",
+      "contractEnd": "2026-09-24 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 15,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 200,
+      "operatingCapacity": 200,
+      "quarterKwh": 2498,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2023-08-07 17:29:11",
+      "contractEnd": "2026-07-06 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 16,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 250,
+      "operatingCapacity": 250,
+      "quarterKwh": 0,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2020-09-21 09:49:01",
+      "contractEnd": "2026-10-23 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 17,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 1600,
+      "operatingCapacity": 1600,
+      "quarterKwh": 134740,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2016-01-25 00:00:00",
+      "contractEnd": "2025-02-28 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 18,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 2400,
+      "operatingCapacity": 2400,
+      "quarterKwh": 141240,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2020-06-12 00:00:00",
+      "contractEnd": "2026-06-25 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 19,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 800,
+      "operatingCapacity": 800,
+      "quarterKwh": 0,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2016-12-27 00:00:00",
+      "contractEnd": "2026-10-22 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 20,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 50,
+      "operatingCapacity": 50,
+      "quarterKwh": 1703,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2018-06-07 10:42:29",
+      "contractEnd": "2026-10-20 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 21,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 400,
+      "operatingCapacity": 400,
+      "quarterKwh": 1195,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2025-09-08 10:04:48",
+      "contractEnd": "2026-09-04 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 22,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 1000,
+      "operatingCapacity": 1000,
+      "quarterKwh": 5112,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2023-11-06 16:43:56",
+      "contractEnd": "2026-06-16 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 23,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 1100,
+      "operatingCapacity": 1100,
+      "quarterKwh": 57864,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2025-11-04 10:55:28",
+      "contractEnd": "2026-05-02 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 24,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 1260,
+      "operatingCapacity": 1260,
+      "quarterKwh": 0,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2021-05-24 00:00:00",
+      "contractEnd": "2026-08-31 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 25,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 1890,
+      "operatingCapacity": 1890,
+      "quarterKwh": 0,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2020-09-07 00:00:00",
+      "contractEnd": "2026-10-17 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 26,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 1600,
+      "operatingCapacity": 1600,
+      "quarterKwh": 243960,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2019-01-18 00:00:00",
+      "contractEnd": "2025-12-19 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 27,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 800,
+      "operatingCapacity": 800,
+      "quarterKwh": 69020,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2015-10-22 00:00:00",
+      "contractEnd": "2026-06-01 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 28,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 1000,
+      "operatingCapacity": 1000,
+      "quarterKwh": 45348,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2020-07-29 10:25:42",
+      "contractEnd": "2026-08-10 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 29,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 500,
+      "operatingCapacity": 500,
+      "quarterKwh": 5382,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2025-04-15 00:00:00",
+      "contractEnd": "2026-10-08 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 30,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 250,
+      "operatingCapacity": 250,
+      "quarterKwh": 129,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2018-05-23 16:55:44",
+      "contractEnd": "2026-10-22 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 31,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 250,
+      "operatingCapacity": 250,
+      "quarterKwh": 0,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2022-09-23 09:03:52",
+      "contractEnd": "2026-09-03 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 32,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 1260,
+      "operatingCapacity": 1260,
+      "quarterKwh": 18585,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2019-01-11 00:00:00",
+      "contractEnd": "2026-10-22 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 33,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 800,
+      "operatingCapacity": 800,
+      "quarterKwh": 255924,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2016-08-26 00:00:00",
+      "contractEnd": "2025-08-26 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 34,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 1890,
+      "operatingCapacity": 1890,
+      "quarterKwh": 138120,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2023-06-20 08:32:06",
+      "contractEnd": "2026-04-27 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 35,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 200,
+      "operatingCapacity": 200,
+      "quarterKwh": 0,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2021-12-01 00:00:00",
+      "contractEnd": "2026-10-20 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 36,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 1250,
+      "operatingCapacity": 1250,
+      "quarterKwh": 5610,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2026-07-07 15:52:21",
+      "contractEnd": "2029-07-06 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 37,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流380V",
+      "contractCapacity": 40,
+      "operatingCapacity": 40,
+      "quarterKwh": 0,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2025-09-26 00:00:00",
+      "contractEnd": "2026-09-24 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 38,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 400,
+      "operatingCapacity": 400,
+      "quarterKwh": 875,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2025-09-08 10:04:48",
+      "contractEnd": "2026-09-04 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 39,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 400,
+      "operatingCapacity": 400,
+      "quarterKwh": 1500,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2024-01-18 00:00:00",
+      "contractEnd": "2028-01-16 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 40,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 1100,
+      "operatingCapacity": 1100,
+      "quarterKwh": 79344,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2025-11-04 10:55:28",
+      "contractEnd": "2026-05-02 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 41,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 2520,
+      "operatingCapacity": 2520,
+      "quarterKwh": 2817570,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2019-11-01 00:00:00",
+      "contractEnd": "2026-09-27 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 42,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 1260,
+      "operatingCapacity": 1260,
+      "quarterKwh": 217260,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2026-03-31 14:17:10",
+      "contractEnd": "2029-03-29 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 43,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 2400,
+      "operatingCapacity": 2400,
+      "quarterKwh": 82080,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2020-06-12 00:00:00",
+      "contractEnd": "2026-06-25 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 44,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 250,
+      "operatingCapacity": 250,
+      "quarterKwh": 45170,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2020-08-07 10:02:20",
+      "contractEnd": "2026-08-05 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 45,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 1890,
+      "operatingCapacity": 1890,
+      "quarterKwh": 155730,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2023-06-20 08:32:06",
+      "contractEnd": "2026-04-27 00:00:00",
+      "reason": "临时用电到期日期早于当前时间"
+    },
+    {
+      "row": 46,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 1000,
+      "operatingCapacity": 1000,
+      "quarterKwh": 5040,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2023-11-06 16:43:56",
+      "contractEnd": "2026-06-16 00:00:00",
+      "reason": "临时用电到期日期早于当前时间、临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 47,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 800,
+      "operatingCapacity": 800,
+      "quarterKwh": 247548,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2016-08-26 00:00:00",
+      "contractEnd": "2025-08-26 00:00:00",
+      "reason": "临时用电到期日期早于当前时间、临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 48,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 1250,
+      "operatingCapacity": 1250,
+      "quarterKwh": 5190,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2026-07-07 15:52:21",
+      "contractEnd": "2029-07-06 00:00:00",
+      "reason": "临时用电到期日期早于当前时间、临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 49,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 1600,
+      "operatingCapacity": 1600,
+      "quarterKwh": 156100,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2016-01-25 00:00:00",
+      "contractEnd": "2025-02-28 00:00:00",
+      "reason": "临时用电到期日期早于当前时间、临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 50,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 1260,
+      "operatingCapacity": 1260,
+      "quarterKwh": 579600,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2020-05-09 00:00:00",
+      "contractEnd": "2026-08-14 00:00:00",
+      "reason": "临时用电到期日期早于当前时间、临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 51,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 500,
+      "operatingCapacity": 500,
+      "quarterKwh": 3618,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2018-05-23 16:56:08",
+      "contractEnd": "2026-09-25 00:00:00",
+      "reason": "临时用电到期日期早于当前时间、临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 52,
+      "period": "202610",
+      "themes": "临电逾期",
+      "voltage": "交流10kV",
+      "contractCapacity": 800,
+      "operatingCapacity": 800,
+      "quarterKwh": 70400,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2015-10-22 00:00:00",
+      "contractEnd": "2026-06-01 00:00:00",
+      "reason": "临时用电到期日期早于当前时间、临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 53,
+      "period": "202610",
+      "themes": "临电逾期、疑似临代正",
+      "voltage": "交流10kV",
+      "contractCapacity": 1880,
+      "operatingCapacity": 1880,
+      "quarterKwh": 864800,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2023-06-02 00:00:00",
+      "contractEnd": "2026-07-14 00:00:00",
+      "reason": "临时用电到期日期早于当前时间、临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 54,
+      "period": "202610",
+      "themes": "临电逾期、疑似临代正",
+      "voltage": "交流10kV",
+      "contractCapacity": 1600,
+      "operatingCapacity": 1600,
+      "quarterKwh": 736000,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2019-01-18 00:00:00",
+      "contractEnd": "2025-12-19 00:00:00",
+      "reason": "临时用电到期日期早于当前时间、临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 55,
+      "period": "202610",
+      "themes": "临电逾期、疑似临代正",
+      "voltage": "交流10kV",
+      "contractCapacity": 200,
+      "operatingCapacity": 200,
+      "quarterKwh": 92000,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2024-04-02 00:00:00",
+      "contractEnd": "2026-09-19 00:00:00",
+      "reason": "临时用电到期日期早于当前时间、临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 56,
+      "period": "202610",
+      "themes": "临电逾期、疑似临代正",
+      "voltage": "交流10kV",
+      "contractCapacity": 500,
+      "operatingCapacity": 500,
+      "quarterKwh": 230000,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2023-04-13 11:10:46",
+      "contractEnd": "2026-09-17 00:00:00",
+      "reason": "临时用电到期日期早于当前时间、临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 57,
+      "period": "202610",
+      "themes": "临电逾期、疑似临代正",
+      "voltage": "交流10kV",
+      "contractCapacity": 1260,
+      "operatingCapacity": 1260,
+      "quarterKwh": 579600,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2021-05-24 00:00:00",
+      "contractEnd": "2026-08-31 00:00:00",
+      "reason": "临时用电到期日期早于当前时间、临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 58,
+      "period": "202610",
+      "themes": "临电逾期、疑似临代正",
+      "voltage": "交流10kV",
+      "contractCapacity": 250,
+      "operatingCapacity": 250,
+      "quarterKwh": 115000,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2022-09-23 09:03:52",
+      "contractEnd": "2026-09-03 00:00:00",
+      "reason": "临时用电到期日期早于当前时间、临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 59,
+      "period": "202610",
+      "themes": "临电逾期、疑似临代正",
+      "voltage": "交流10kV",
+      "contractCapacity": 200,
+      "operatingCapacity": 200,
+      "quarterKwh": 92000,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2023-08-07 17:29:11",
+      "contractEnd": "2026-07-06 00:00:00",
+      "reason": "临时用电到期日期早于当前时间、临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 60,
+      "period": "202610",
+      "themes": "临电逾期、疑似临代正",
+      "voltage": "交流10kV",
+      "contractCapacity": 1000,
+      "operatingCapacity": 1000,
+      "quarterKwh": 460000,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2020-07-29 10:25:42",
+      "contractEnd": "2026-08-10 00:00:00",
+      "reason": "临时用电到期日期早于当前时间、临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 61,
+      "period": "202610",
+      "themes": "临电逾期、疑似临代正",
+      "voltage": "交流10kV",
+      "contractCapacity": 1600,
+      "operatingCapacity": 1600,
+      "quarterKwh": 736000,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2019-01-18 00:00:00",
+      "contractEnd": "2025-12-19 00:00:00",
+      "reason": "临时用电到期日期早于当前时间、临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 62,
+      "period": "202610",
+      "themes": "临电逾期、疑似临代正",
+      "voltage": "交流10kV",
+      "contractCapacity": 800,
+      "operatingCapacity": 800,
+      "quarterKwh": 368000,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2024-06-12 08:06:17",
+      "contractEnd": "2026-06-16 00:00:00",
+      "reason": "临时用电到期日期早于当前时间、临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 63,
+      "period": "202610",
+      "themes": "临电逾期、疑似临代正",
+      "voltage": "交流10kV",
+      "contractCapacity": 1880,
+      "operatingCapacity": 1880,
+      "quarterKwh": 864800,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2023-06-02 00:00:00",
+      "contractEnd": "2026-07-14 00:00:00",
+      "reason": "临时用电到期日期早于当前时间、临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 64,
+      "period": "202610",
+      "themes": "临电逾期、疑似临代正",
+      "voltage": "交流10kV",
+      "contractCapacity": 400,
+      "operatingCapacity": 400,
+      "quarterKwh": 184000,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2024-01-18 00:00:00",
+      "contractEnd": "2028-01-16 00:00:00",
+      "reason": "临时用电到期日期早于当前时间、临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 65,
+      "period": "202610",
+      "themes": "临电逾期、疑似临代正",
+      "voltage": "交流10kV",
+      "contractCapacity": 1890,
+      "operatingCapacity": 1890,
+      "quarterKwh": 869400,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2023-06-20 08:32:06",
+      "contractEnd": "2026-04-27 00:00:00",
+      "reason": "临时用电到期日期早于当前时间、临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 66,
+      "period": "202610",
+      "themes": "临电逾期、疑似临代正",
+      "voltage": "交流10kV",
+      "contractCapacity": 250,
+      "operatingCapacity": 250,
+      "quarterKwh": 115000,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2020-08-07 10:02:20",
+      "contractEnd": "2026-08-05 00:00:00",
+      "reason": "临时用电到期日期早于当前时间、临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 67,
+      "period": "202610",
+      "themes": "临电逾期、疑似临代正",
+      "voltage": "交流10kV",
+      "contractCapacity": 800,
+      "operatingCapacity": 800,
+      "quarterKwh": 368000,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2024-08-06 18:03:32",
+      "contractEnd": "2026-08-05 00:00:00",
+      "reason": "临时用电到期日期早于当前时间、临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 68,
+      "period": "202610",
+      "themes": "临电逾期、疑似临代正",
+      "voltage": "交流10kV",
+      "contractCapacity": 500,
+      "operatingCapacity": 500,
+      "quarterKwh": 230000,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2014-01-26 00:00:00",
+      "contractEnd": "2026-09-01 00:00:00",
+      "reason": "临时用电到期日期早于当前时间、临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 69,
+      "period": "202610",
+      "themes": "临电逾期、疑似临代正",
+      "voltage": "交流10kV",
+      "contractCapacity": 1260,
+      "operatingCapacity": 1260,
+      "quarterKwh": 579600,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2021-05-24 00:00:00",
+      "contractEnd": "2026-08-31 00:00:00",
+      "reason": "临时用电到期日期早于当前时间、临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 70,
+      "period": "202610",
+      "themes": "临电逾期、疑似临代正",
+      "voltage": "交流10kV",
+      "contractCapacity": 1250,
+      "operatingCapacity": 1250,
+      "quarterKwh": 575000,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2023-04-19 00:00:00",
+      "contractEnd": "2026-06-06 00:00:00",
+      "reason": "临时用电到期日期早于当前时间、临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 71,
+      "period": "202610",
+      "themes": "临电逾期、疑似临代正",
+      "voltage": "交流10kV",
+      "contractCapacity": 1000,
+      "operatingCapacity": 1000,
+      "quarterKwh": 460000,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2020-07-29 10:25:42",
+      "contractEnd": "2026-08-10 00:00:00",
+      "reason": "临时用电到期日期早于当前时间、临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 72,
+      "period": "202610",
+      "themes": "临电逾期、疑似临代正",
+      "voltage": "交流10kV",
+      "contractCapacity": 1000,
+      "operatingCapacity": 1000,
+      "quarterKwh": 460000,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2026-01-30 11:19:30",
+      "contractEnd": "2026-07-28 00:00:00",
+      "reason": "临时用电到期日期早于当前时间、临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 73,
+      "period": "202610",
+      "themes": "临电逾期、疑似临代正",
+      "voltage": "交流380V",
+      "contractCapacity": 140,
+      "operatingCapacity": 140,
+      "quarterKwh": 64400,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2023-03-25 00:00:00",
+      "contractEnd": "2026-09-02 00:00:00",
+      "reason": "临时用电到期日期早于当前时间、临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 74,
+      "period": "202610",
+      "themes": "临电逾期、疑似临代正",
+      "voltage": "交流380V",
+      "contractCapacity": 50,
+      "operatingCapacity": 50,
+      "quarterKwh": 23000,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2023-12-14 21:03:30",
+      "contractEnd": "2026-06-13 00:00:00",
+      "reason": "临时用电到期日期早于当前时间、临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 75,
+      "period": "202610",
+      "themes": "临电逾期、疑似临代正",
+      "voltage": "交流10kV",
+      "contractCapacity": 2520,
+      "operatingCapacity": 2520,
+      "quarterKwh": 1159200,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2020-10-28 00:00:00",
+      "contractEnd": "2026-08-31 00:00:00",
+      "reason": "临时用电到期日期早于当前时间、临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 76,
+      "period": "202610",
+      "themes": "临电逾期、疑似临代正",
+      "voltage": "交流10kV",
+      "contractCapacity": 1600,
+      "operatingCapacity": 1600,
+      "quarterKwh": 736000,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2016-01-25 00:00:00",
+      "contractEnd": "2025-02-28 00:00:00",
+      "reason": "临时用电到期日期早于当前时间、临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 77,
+      "period": "202610",
+      "themes": "疑似临代正",
+      "voltage": "交流10kV",
+      "contractCapacity": 1890,
+      "operatingCapacity": 1890,
+      "quarterKwh": 1024650,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2019-02-26 00:00:00",
+      "contractEnd": "2025-01-19 00:00:00",
+      "reason": "临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 78,
+      "period": "202610",
+      "themes": "疑似临代正",
+      "voltage": "交流10kV",
+      "contractCapacity": 630,
+      "operatingCapacity": 630,
+      "quarterKwh": 317490,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2019-02-28 00:00:00",
+      "contractEnd": "2025-01-19 00:00:00",
+      "reason": "临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 79,
+      "period": "202610",
+      "themes": "疑似临代正",
+      "voltage": "交流10kV",
+      "contractCapacity": 630,
+      "operatingCapacity": 630,
+      "quarterKwh": 384050,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2019-04-10 00:00:00",
+      "contractEnd": "2026-05-27 00:00:00",
+      "reason": "临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 80,
+      "period": "202610",
+      "themes": "疑似临代正",
+      "voltage": "交流10kV",
+      "contractCapacity": 630,
+      "operatingCapacity": 630,
+      "quarterKwh": 413382,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2015-05-06 00:00:00",
+      "contractEnd": "2026-09-02 00:00:00",
+      "reason": "临时用电超3年且近三月电量之和大于容量*450小时"
+    },
+    {
+      "row": 81,
+      "period": "202610",
+      "themes": "疑似临代正",
+      "voltage": "交流380V",
+      "contractCapacity": 140,
+      "operatingCapacity": 140,
+      "quarterKwh": 24,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2025-09-29 00:00:00",
+      "contractEnd": "2028-09-25 00:00:00",
+      "reason": "每天凌晨2点到5点有用电量且三小时电量之和大于日平均电量的0.3(变量)且大于50kw(变量)的天数多余5天"
+    },
+    {
+      "row": 82,
+      "period": "202610",
+      "themes": "疑似临代正",
+      "voltage": "交流380V",
+      "contractCapacity": 150,
+      "operatingCapacity": 150,
+      "quarterKwh": 388,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2021-05-07 00:00:00",
+      "contractEnd": "2028-01-01 00:00:00",
+      "reason": "每天凌晨2点到5点有用电量且三小时电量之和大于日平均电量的0.3(变量)且大于50kw(变量)的天数多余6天"
+    },
+    {
+      "row": 83,
+      "period": "202610",
+      "themes": "疑似临代正",
+      "voltage": "交流380V",
+      "contractCapacity": 130,
+      "operatingCapacity": 130,
+      "quarterKwh": 29593,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2026-09-23 00:00:00",
+      "contractEnd": "2027-03-20 00:00:00",
+      "reason": "每天凌晨2点到5点有用电量且三小时电量之和大于日平均电量的0.3(变量)且大于50kw(变量)的天数多余7天"
+    },
+    {
+      "row": 84,
+      "period": "202610",
+      "themes": "疑似临代正",
+      "voltage": "交流380V",
+      "contractCapacity": 15,
+      "operatingCapacity": 15,
+      "quarterKwh": 0,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2025-11-06 00:00:00",
+      "contractEnd": "2027-11-03 00:00:00",
+      "reason": "每天凌晨2点到5点有用电量且三小时电量之和大于日平均电量的0.3(变量)且大于50kw(变量)的天数多余8天"
+    },
+    {
+      "row": 85,
+      "period": "202610",
+      "themes": "疑似临代正",
+      "voltage": "交流380V",
+      "contractCapacity": 15,
+      "operatingCapacity": 15,
+      "quarterKwh": 0,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2025-11-06 00:00:00",
+      "contractEnd": "2027-11-03 00:00:00",
+      "reason": "每天凌晨2点到5点有用电量且三小时电量之和大于日平均电量的0.3(变量)且大于50kw(变量)的天数多余9天"
+    },
+    {
+      "row": 86,
+      "period": "202610",
+      "themes": "疑似临代正",
+      "voltage": "交流380V",
+      "contractCapacity": 20,
+      "operatingCapacity": 20,
+      "quarterKwh": 0,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2025-11-25 00:00:00",
+      "contractEnd": "2026-11-18 00:00:00",
+      "reason": "每天凌晨2点到5点有用电量且三小时电量之和大于日平均电量的0.3(变量)且大于50kw(变量)的天数多余10天"
+    },
+    {
+      "row": 87,
+      "period": "202610",
+      "themes": "疑似临代正",
+      "voltage": "交流380V",
+      "contractCapacity": 100,
+      "operatingCapacity": 100,
+      "quarterKwh": 0,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2021-03-04 00:00:00",
+      "contractEnd": "2028-03-02 00:00:00",
+      "reason": "每天凌晨2点到5点有用电量且三小时电量之和大于日平均电量的0.3(变量)且大于50kw(变量)的天数多余11天"
+    },
+    {
+      "row": 88,
+      "period": "202610",
+      "themes": "疑似临代正",
+      "voltage": "交流380V",
+      "contractCapacity": 45,
+      "operatingCapacity": 45,
+      "quarterKwh": 2615,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2019-10-24 00:00:00",
+      "contractEnd": "2033-12-15 00:00:00",
+      "reason": "每天凌晨2点到5点有用电量且三小时电量之和大于日平均电量的0.3(变量)且大于50kw(变量)的天数多余12天"
+    },
+    {
+      "row": 89,
+      "period": "202610",
+      "themes": "疑似临代正",
+      "voltage": "交流380V",
+      "contractCapacity": 5,
+      "operatingCapacity": 5,
+      "quarterKwh": 0,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2024-08-21 00:00:00",
+      "contractEnd": "2027-09-25 00:00:00",
+      "reason": "每天凌晨2点到5点有用电量且三小时电量之和大于日平均电量的0.3(变量)且大于50kw(变量)的天数多余13天"
+    },
+    {
+      "row": 90,
+      "period": "202610",
+      "themes": "疑似临代正",
+      "voltage": "交流380V",
+      "contractCapacity": 140,
+      "operatingCapacity": 140,
+      "quarterKwh": 24,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2025-09-29 00:00:00",
+      "contractEnd": "2028-09-25 00:00:00",
+      "reason": "每天凌晨2点到5点有用电量且三小时电量之和大于日平均电量的0.3(变量)且大于50kw(变量)的天数多余14天"
+    },
+    {
+      "row": 91,
+      "period": "202610",
+      "themes": "疑似临代正",
+      "voltage": "交流380V",
+      "contractCapacity": 150,
+      "operatingCapacity": 150,
+      "quarterKwh": 638,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2021-05-07 00:00:00",
+      "contractEnd": "2028-01-01 00:00:00",
+      "reason": "每天凌晨2点到5点有用电量且三小时电量之和大于日平均电量的0.3(变量)且大于50kw(变量)的天数多余15天"
+    },
+    {
+      "row": 92,
+      "period": "202610",
+      "themes": "疑似临代正",
+      "voltage": "交流380V",
+      "contractCapacity": 20,
+      "operatingCapacity": 20,
+      "quarterKwh": 0,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2025-11-25 00:00:00",
+      "contractEnd": "2026-11-18 00:00:00",
+      "reason": "每天凌晨2点到5点有用电量且三小时电量之和大于日平均电量的0.3(变量)且大于50kw(变量)的天数多余16天"
+    },
+    {
+      "row": 93,
+      "period": "202610",
+      "themes": "疑似临代正",
+      "voltage": "交流380V",
+      "contractCapacity": 130,
+      "operatingCapacity": 130,
+      "quarterKwh": 6172,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2026-09-23 00:00:00",
+      "contractEnd": "2027-03-20 00:00:00",
+      "reason": "每天凌晨2点到5点有用电量且三小时电量之和大于日平均电量的0.3(变量)且大于50kw(变量)的天数多余17天"
+    },
+    {
+      "row": 94,
+      "period": "202610",
+      "themes": "疑似临代正",
+      "voltage": "交流380V",
+      "contractCapacity": 15,
+      "operatingCapacity": 15,
+      "quarterKwh": 0,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2025-11-06 00:00:00",
+      "contractEnd": "2027-11-03 00:00:00",
+      "reason": "每天凌晨2点到5点有用电量且三小时电量之和大于日平均电量的0.3(变量)且大于50kw(变量)的天数多余18天"
+    },
+    {
+      "row": 95,
+      "period": "202610",
+      "themes": "疑似临代正",
+      "voltage": "交流380V",
+      "contractCapacity": 15,
+      "operatingCapacity": 15,
+      "quarterKwh": 0,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2025-11-06 00:00:00",
+      "contractEnd": "2027-11-03 00:00:00",
+      "reason": "每天凌晨2点到5点有用电量且三小时电量之和大于日平均电量的0.3(变量)且大于50kw(变量)的天数多余19天"
+    },
+    {
+      "row": 96,
+      "period": "202610",
+      "themes": "疑似临代正",
+      "voltage": "交流380V",
+      "contractCapacity": 100,
+      "operatingCapacity": 100,
+      "quarterKwh": 0,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2021-03-04 00:00:00",
+      "contractEnd": "2028-03-02 00:00:00",
+      "reason": "每天凌晨2点到5点有用电量且三小时电量之和大于日平均电量的0.3(变量)且大于50kw(变量)的天数多余20天"
+    },
+    {
+      "row": 97,
+      "period": "202610",
+      "themes": "疑似临代正",
+      "voltage": "交流380V",
+      "contractCapacity": 45,
+      "operatingCapacity": 45,
+      "quarterKwh": 1541,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2019-10-24 00:00:00",
+      "contractEnd": "2033-12-15 00:00:00",
+      "reason": "每天凌晨2点到5点有用电量且三小时电量之和大于日平均电量的0.3(变量)且大于50kw(变量)的天数多余21天"
+    },
+    {
+      "row": 98,
+      "period": "202610",
+      "themes": "疑似临代正",
+      "voltage": "交流35kV",
+      "contractCapacity": 10050,
+      "operatingCapacity": 10050,
+      "quarterKwh": 5040840,
+      "electricityType": "装表临时用电",
+      "energizedAt": "2019-04-22 00:00:00",
+      "contractEnd": "2027-09-13 00:00:00",
+      "reason": "临时用电超3年且近三月电量之和大于容量*450小时"
+    }
+  ],
+  "workOrders": [
+    {
+      "row": 2,
+      "values": [
+        null,
+        null,
+        "临电逾期、疑似临代正",
+        "有",
+        "整改中",
+        "经核查 用户编号：XXX，用户名称XX,存在临时用电超期稽查问题。现场为开发商所建设的小区已入住居民，但小区用电仍由原基建用临时用电带全部负荷，已多次向和用户沟通，因资金原因无法改为一户一表。",
+        "已向政府报备，请求政府协助督促临时用电带正式用电小区办理正式用电手续。",
+        "客户原因",
+        "临时用电代替正式用电",
+        "2025-05-05 00:00:00",
+        "2025-05-12 00:00:00"
+      ]
+    },
+    {
+      "row": 3,
+      "values": [
+        null,
+        null,
+        "临电逾期、疑似临代正",
+        "有",
+        "整改中",
+        "该户为临时电已带正式电（居民小区），临时电已超期，无法续签，供电公司多次下发整改通知单并报备政府，因考虑到民生问题无法销户停电处理",
+        "已向政府报备，请求政府协助督促临时用电带正式用电小区办理正式用电手续。",
+        "客户原因",
+        "临时用电代替正式用电",
+        "2025-05-06 00:00:00",
+        "2025-05-13 00:00:00"
+      ]
+    },
+    {
+      "row": 4,
+      "values": [
+        null,
+        null,
+        "临电逾期、疑似临代正",
+        "有",
+        "整改中",
+        "该户私自将临时施工用电供给居民生活、消防、电梯等设施，已下达《用电检查结果通知书》，要求客户限期整改，未续签合同。",
+        "已向政府报备，请求政府协助督促临时用电带正式用电小区办理正式用电手续。",
+        "客户原因",
+        "临时用电代替正式用电",
+        "2025-05-07 00:00:00",
+        "2025-05-14 00:00:00"
+      ]
+    },
+    {
+      "row": 5,
+      "values": [
+        null,
+        null,
+        "临电逾期、疑似临代正",
+        "有",
+        "整改中",
+        "临时用电超3年且近三月电量之和大于容量*N小时，已于2025年5月9日完成临时用电延期，该用户存在临时电带正式电问题，已与政府进行报备，并定期对用户进行检查，因用户资金问题未完成正式电。",
+        "已向政府报备，请求政府协助督促临时用电带正式用电小区办理正式用电手续。",
+        "客户原因",
+        "临时用电代替正式用电",
+        "2025-05-08 00:00:00",
+        "2025-05-15 00:00:00"
+      ]
+    },
+    {
+      "row": 6,
+      "values": [
+        null,
+        null,
+        "临电逾期、疑似临代正",
+        "有",
+        "整改中",
+        "临时用电超3年且近三月电量之和大于容量*N小时，已于2025年5月9日完成临时用电延期，该用户存在临时电带正式电问题，已与政府进行报备，并定期对用户进行检查，因用户资金问题未完成正式电。",
+        "已向政府报备，请求政府协助督促临时用电带正式用电小区办理正式用电手续。",
+        "客户原因",
+        "临时用电代替正式用电",
+        "2025-05-09 00:00:00",
+        "2025-05-16 00:00:00"
+      ]
+    },
+    {
+      "row": 7,
+      "values": [
+        null,
+        null,
+        "临电逾期、疑似临代正",
+        "有",
+        "整改中",
+        "该户私自将临时施工用电供给居民生活、消防、电梯等设施，已下达《用电检查结果通知书》，要求客户限期整改，未续签合同。",
+        "已向政府报备，请求政府协助督促临时用电带正式用电小区办理正式用电手续。",
+        "客户原因",
+        "临时用电代替正式用电",
+        "2025-05-10 00:00:00",
+        "2025-05-17 00:00:00"
+      ]
+    },
+    {
+      "row": 8,
+      "values": [
+        null,
+        null,
+        "临电逾期、疑似临代正",
+        "有",
+        "整改中",
+        "该户私自将临时施工用电供给居民生活、消防、电梯等设施，已下达《用电检查结果通知书》，要求客户限期整改，未续签合同。",
+        "已向政府报备，请求政府协助督促临时用电带正式用电小区办理正式用电手续。",
+        "客户原因",
+        "临时用电代替正式用电",
+        "2025-05-11 00:00:00",
+        "2025-05-18 00:00:00"
+      ]
+    },
+    {
+      "row": 9,
+      "values": [
+        null,
+        null,
+        "临电逾期、疑似临代正",
+        "有",
+        "整改中",
+        "该户私自将临时施工用电供给居民生活、消防、电梯等设施，已下达《用电检查结果通知书》，要求客户限期整改，未续签合同。",
+        "已向政府报备，请求政府协助督促临时用电带正式用电小区办理正式用电手续。",
+        "客户原因",
+        "临时用电代替正式用电",
+        "2025-05-12 00:00:00",
+        "2025-05-19 00:00:00"
+      ]
+    },
+    {
+      "row": 10,
+      "values": [
+        null,
+        null,
+        "临电逾期、疑似临代正",
+        "有",
+        "整改中",
+        "该户私自将临时施工用电供给居民生活、消防、电梯等设施，已下达《用电检查结果通知书》，要求客户限期整改。",
+        "已向政府报备，请求政府协助督促临时用电带正式用电小区办理正式用电手续。",
+        "客户原因",
+        "临时用电代替正式用电",
+        "2025-05-13 00:00:00",
+        "2025-05-20 00:00:00"
+      ]
+    },
+    {
+      "row": 11,
+      "values": [
+        null,
+        null,
+        "临电逾期、疑似临代正",
+        "有",
+        "整改中",
+        "该户为临时电已带正式电（居民小区），临时电已超期，无法续签，供电公司多次下发整改通知单并报备政府，因考虑到民生问题无法销户停电处理",
+        "已向政府报备，请求政府协助督促临时用电带正式用电小区办理正式用电手续。",
+        "客户原因",
+        "临时用电代替正式用电",
+        "2025-05-14 00:00:00",
+        "2025-05-21 00:00:00"
+      ]
+    },
+    {
+      "row": 12,
+      "values": [
+        null,
+        null,
+        "临电逾期、疑似临代正",
+        "有",
+        "已整改",
+        "该户为临时电已带正式电（居民小区），临时电已超期，无法续签，供电公司多次下发整改通知单并报备政府，因考虑到民生问题无法销户停电处理。",
+        "现已协调地产完成一户一表改造，已销户。",
+        "客户原因",
+        "临时用电代替正式用电",
+        "2025-05-15 00:00:00",
+        "2025-05-22 00:00:00"
+      ]
+    },
+    {
+      "row": 13,
+      "values": [
+        null,
+        null,
+        "临电逾期、疑似临代正",
+        "有",
+        "整改中",
+        "某房地产公司从2011年报装至今用电性质为10千伏临时基建用电，用电变压器6台，用于某小区的开发建设。\n2022年1月，用户申请正式用电。目前该小区正式用电配套设施施工已基本完成，但房地产公司未提交正式用电工程验收送电申请，按照《供电营业规则》等相关政策，供电公司无法开展小区正式用电的下一步接入工作。\n针对该房地产公司私自将临时基建用电用于小区生活用电的问题，供电公司自2023年以来已向房地产公司、小区物业多次下达《用电检查结果通知书》，要求消除用电安全隐患，终止私自向住户转供电行为。并向政府提交书面报告说明该小区用电安全隐患。\n但目前除8号楼正在办理相关手续移交给供电公司，其他楼栋均属于临时用电，且超期无法整改。因开发商与政府存在矛盾，迟迟无法进行整改。",
+        "下一步供电公司将进一步加大与开发商、政府部门沟通力度，推进该小区全部接入正式用电工作。",
+        "客户原因",
+        "临时用电代替正式用电",
+        "2025-05-16 00:00:00",
+        "2025-05-23 00:00:00"
+      ]
+    },
+    {
+      "row": 14,
+      "values": [
+        null,
+        null,
+        "疑似临代正",
+        "有",
+        "整改中",
+        "此户为临时用电带正式电。小区建成后开发商未进行一户一表改造移交，目前无力承担后续移交工作。此问题前期已向住建局及管委会报备",
+        "此问题前期已向住建局及管委会报备",
+        "客户原因",
+        "临时用电代替正式用电",
+        "2025-05-17 00:00:00",
+        "2025-05-24 00:00:00"
+      ]
+    },
+    {
+      "row": 15,
+      "values": [
+        null,
+        null,
+        "临电逾期、疑似临代正",
+        "有",
+        "已整改",
+        "2025年4月19日临时用电到期，但用户未进行临电延期，导致系统临电超期，系统无法进行续期。此户为临带正小区，重新报装正式用电。",
+        "此户为临带正小区，重新报装正式用电",
+        "客户原因",
+        "临时用电代替正式用电",
+        "2025-05-18 00:00:00",
+        "2025-05-25 00:00:00"
+      ]
+    },
+    {
+      "row": 16,
+      "values": [
+        null,
+        null,
+        "疑似临代正",
+        "有",
+        "整改中",
+        "该户私自将临时施工用电供给居民生活、消防、电梯等设施，已下达《用电检查结果通知书》，要求客户限期整改，未续签合同。",
+        "已向政府报备，请求政府协助督促临时用电带正式用电小区办理正式用电手续。",
+        "客户原因",
+        "临时用电代替正式用电",
+        "2025-05-19 00:00:00",
+        "2025-05-26 00:00:00"
+      ]
+    },
+    {
+      "row": 17,
+      "values": [
+        null,
+        null,
+        "临电逾期、疑似临代正",
+        "有",
+        "整改中",
+        "该户为临时电已带正式电（学校），临时电已超期，无法续签，供电公司多次下发整改通知单并报备政府，因考虑到民生问题无法销户停电处理",
+        "已向政府报备，请求政府协助督促临时用电带正式用电小区办理正式用电手续。",
+        "客户原因",
+        "临时用电代替正式用电",
+        "2025-05-20 00:00:00",
+        "2025-05-27 00:00:00"
+      ]
+    },
+    {
+      "row": 18,
+      "values": [
+        null,
+        null,
+        "临电逾期、疑似临代正",
+        "有",
+        "整改中",
+        "该户为临时电已带正式电（学校），临时电已超期，无法续签，供电公司多次下发整改通知单并报备政府，因考虑到民生问题无法销户停电处理",
+        "已向政府报备，请求政府协助督促临时用电带正式用电小区办理正式用电手续。",
+        "客户原因",
+        "临时用电代替正式用电",
+        "2025-05-21 00:00:00",
+        "2025-05-28 00:00:00"
+      ]
+    },
+    {
+      "row": 19,
+      "values": [
+        null,
+        null,
+        "疑似临代正",
+        "有",
+        "整改中",
+        "此户为临带正小区，重新报装正式用电",
+        "建立临时用电监控机制，督促开发商交房前办理正式用电申请，提升居民入住后的供电可靠性。同时加强用电检查管理，对于出现临时电带正式电的问题，及时下达隐患整改通知单，对于拒不整改的形成报告，按季度报送政府相关部门备案，协同推进问题治理。",
+        "客户原因",
+        "临时用电代替正式用电",
+        "2025-05-22 00:00:00",
+        "2025-05-29 00:00:00"
+      ]
+    },
+    {
+      "row": 20,
+      "values": [
+        null,
+        null,
+        "临电逾期、疑似临代正",
+        "无",
+        "无需整改",
+        "用户被稽查出“临时接电超期”问题。该户为基建用户，同时被稽查出“临时用电超3年且近三月电量之和大于容量乘以450小时”。经现场核查，目前现场基建未完工，仍需临时用电，现场确实为基建用电。用户已申请办理临时用电延期，流程编号xx，目前临时供用电合同到期日期为2026-10-13，临电合同未超期。",
+        null,
+        null,
+        null,
+        "2025-09-05 00:00:00",
+        "2025-09-12 00:00:00"
+      ]
+    },
+    {
+      "row": 21,
+      "values": [
+        null,
+        null,
+        "疑似临代正",
+        "有",
+        "已整改",
+        "用户临时用电已经完成，现场已转为正式用电，用户2017年11月24日立户，临电到期时间为2025年3月29日，经检查发现用户已转为正式电，\n但是由于用户属于临带正小区，若转为正式用电需要转为一户一表小区",
+        "计划在本月做完小区居民的入户宣传后进行一户一表的改造，改造完毕后进行临时用电户的销户工作",
+        "客户原因",
+        "临时用电代替正式用电",
+        "2025-07-15 00:00:00",
+        "2025-07-22 00:00:00"
+      ]
+    },
+    {
+      "row": 22,
+      "values": [
+        null,
+        null,
+        "疑似临代正",
+        "有",
+        "已整改",
+        "用户临时用电未完成，现场小区部分楼宇正在建设中，用户2018年11月29日立户，到期时间为2025年2月28日，由于临电到期后无法进行延期，用户于2025年3月10日重新进行了临时用电的报装，新的户号为XX，业扩工单编号为XX，但由于新的临时用电户资料不全导致无法归档，因此无法进行原临电户的销户",
+        "新临时用电户归档后进行原临时用电户的销户工作，完成整改",
+        "客户原因",
+        "临电逾期",
+        "2025-07-15 00:00:00",
+        "2025-07-22 00:00:00"
+      ]
+    },
+    {
+      "row": 23,
+      "values": [
+        null,
+        null,
+        "疑似临代正",
+        "有",
+        "已整改",
+        "用户临时用电已经完成，现场已转为正式用电，用户2018年11月29日立户，临电到期时间为2025年3月29日，到期后经检查发现用户已转为正式电，现场为某大楼，用户于2025年4月14日进行正式电的报装，户号为XX，业扩工单编号为XX，但由于正式用电未归档，因此无法进行原临电户的销户",
+        "正式电归档后进行原临时用电户的销户工作，完成整改",
+        "客户原因",
+        "临时用电代替正式用电",
+        "2025-07-15 00:00:00",
+        "2025-07-22 00:00:00"
+      ]
+    },
+    {
+      "row": 24,
+      "values": [
+        null,
+        null,
+        "临电逾期",
+        "有",
+        "已整改",
+        "经稽查发现该用户存在用户临时接电超期问题，经核查该用户临时用电合同已经在2025.4.28日到期，通知用户到期后，用户未及时过来办理销户手续",
+        "通知用户办理销户手续，已于6月30日完成销户归档，加强临时用电用户的管理，对于快到期的用户，提前进行通知",
+        "客户原因",
+        "临电逾期",
+        "2025-06-23 00:00:00",
+        "2025-06-30 00:00:00"
+      ]
+    },
+    {
+      "row": 25,
+      "values": [
+        null,
+        null,
+        "疑似临代正",
+        "有",
+        "已整改",
+        "经营业厅业扩人员核实，用户于2017年6月16日报装临时用电，现场仍为基建用电，用电已经超过三年，用户已经在2025年9月18日做销户处理。",
+        "用户已经在2025年9月11日做销户处理。（销户流程编号：XX）",
+        "客户原因",
+        "临电逾期",
+        "2025-09-24 00:00:00",
+        "2025-10-01 00:00:00"
+      ]
+    },
+    {
+      "row": 26,
+      "values": [
+        null,
+        null,
+        "临电逾期",
+        "有",
+        "已整改",
+        "该户临时用电到期时间为2025年3月31日，临时电到期前已告知该户临时用电到期期限，如需办理延期的，应当在到期前向供电企业提出申请。用户接到通知后于2025年3月28日办理了临时电延期手续，流程编号xx，但因系统出现错误导致该流程无法正常下发，因此工作人员于2025年3月31日终止了该流程并重启临时电延期流程，因系统判断当日临时电时限到期，无法再次发起临时电延期流程，导致用户临时用电期限超期。",
+        "因临时电超期后无法发起除销户流程外的其他流程，因此对该户进行了销户处理，并为客户办理新装临时用电，新装临时用电编号为；销户流程编号XX，该流程在2025年7月14日已归档，客户销户流程已完结。",
+        "系统原因",
+        "临电逾期",
+        "2025-09-09 00:00:00",
+        "2025-09-16 00:00:00"
+      ]
+    },
+    {
+      "row": 27,
+      "values": [
+        null,
+        null,
+        "疑似临代正",
+        "有",
+        "已整改",
+        "经核实；该户临时接电设备已经全部拆除，该户账户里有余额，无法销户。",
+        "11月19日已销户，流程编号（XX）",
+        "客户原因",
+        "临电逾期",
+        "2025-07-28 00:00:00",
+        "2025-08-04 00:00:00"
+      ]
+    },
+    {
+      "row": 28,
+      "values": [
+        null,
+        null,
+        "疑似临代正",
+        "有",
+        "整改中",
+        "该用户为临时用电用户，用于XX项目基建临时用电，临电到期日期为2025年2月28日，至今已逾期。 经核实，工作人员已于临电到期前向用户下发《临电到期通知单》（详见附件1），但因该公司资金断裂，因此在临电到期前未办理临时用电延期业务，导致临电逾期。 现该小区基建临时用电及正式用电由政府部门协调推进（详见附件2），因该小区暂未接入正式电，但已有部分居民入住（原因为政府及住建部门在未通知供电部门的情况下提前交房），目前暂由临电转代入住居民用电。为防止发生负面舆情，未对其合同逾期及临代正的情形进行终止供电，并已向公司报备（详见附件3）。 在政府牵头协调下于2025年7月18日用以办理了变压器新装增容手续，供电公司已与2025年7月24日完成方案答复（详见附件4）；目前由于甲方不配合政府部门和施工单位推进此事，导致工程进度缓慢。 截止目前该小区仍未完成正式电接入，需待该小区接入“一户一表”正式电后，再对该临时用电户进行销户整改。",
+        "截止目前该小区仍未完成正式电接入，需待该小区接入“一户一表”正式电后，再对该临时用电户进行销户整改。",
+        "客户原因",
+        "临时用电代替正式用电",
+        "2026-05-28 00:00:00",
+        "2026-06-04 00:00:00"
+      ]
+    },
+    {
+      "row": 29,
+      "values": [
+        null,
+        null,
+        "临电逾期、疑似临代正",
+        "有",
+        "整改中",
+        "经核实，业扩专业、用电检查专业多次提醒用户施工方办理正式用电或销户，用户多次推脱，因考虑用户为政府工程，未采取停电等措施，直至2026年8月20日用户才带资料来营业厅办理正式用电，预计9月10日前完成整改。",
+        "预计9月10日前完成正式电整改",
+        "客户原因",
+        "临时用电代替正式用电",
+        "2026-07-28 00:00:00",
+        "2026-08-04 00:00:00"
+      ]
+    },
+    {
+      "row": 30,
+      "values": [
+        null,
+        null,
+        "临电逾期、疑似临代正",
+        "有",
+        "整改中",
+        "此户为房屋建筑业临时用电，系统临电到期日期为2025.4.19，由于用户在到期前未能及时办理临电延期，导致系统临电超期。此户现已为临带正小区，重新报装临电不符合要求，导致此户超期搁置，为保障小区民生用电未对小区进行停电处理，并将情况向政府进行了汇报。目前已通知开发商尽快开展正式电“一户一表”改造，待改造完毕并“一户一表”上户后，将临电户进行销户。",
+        "已向政府进行了汇报。目前已通知开发商尽快开展正式电“一户一表”改造，待改造完毕并“一户一表”上户后，将临电户进行销户。",
+        "客户原因",
+        "临时用电代替正式用电",
+        "2026-02-25 00:00:00",
+        "2026-03-04 00:00:00"
+      ]
+    },
+    {
+      "row": 31,
+      "values": [
+        null,
+        null,
+        "疑似临代正",
+        "无",
+        "无需整改",
+        "用户被稽查出“疑似临代正异常稽查规则”问题。该户2019-12-04立户，为装表临时用电，由于房地产行业低迷，资金周转异常，房地产建筑迟缓停滞，系统查询时间电量为零，不存在临代正问题，故无异常，无需整改。",
+        null,
+        null,
+        null,
+        "2026-04-28 00:00:00",
+        "2026-05-05 00:00:00"
+      ]
+    },
+    {
+      "row": 32,
+      "values": [
+        null,
+        null,
+        "临电逾期、疑似临代正",
+        "有",
+        "已整改",
+        "该户2017年立户时为临时用电户，后期建设完成，改为小区正式用电，用户提交相应资料，但由于工作人员对业务掌握不熟练，直接在临时用电旧户上将电价改为居民合表电价，与现场实际相符。",
+        "将此户销户重新新装正式用电。",
+        "公司原因",
+        null,
+        "2026-05-29 00:00:00",
+        "2026-06-05 00:00:00"
+      ]
+    },
+    {
+      "row": 33,
+      "values": [
+        null,
+        null,
+        "临电逾期、疑似临代正",
+        "有",
+        "已整改",
+        "某物业公司为关联客户，某医院医院变压器为临时基建，医院建设完毕后，计划将该变压器迁移至关联户小区用于居民正式用电。2019年小区已建好，客户提交正式用电手续计划将医院变压器迁移至小区用于新建楼栋的居民正式用电。经核实，现场用电情况确实为居民用电。根据用户实际情况，应进行销户新增转为正式电，2019年发起过户流程，将医院过户给物业公司，签订了正式电合同，但由于操作疏忽，用电类型没有更改，小区在系统内仍为临电，但现场为小区居民用电，为了保障居民用电，先不进行销户，等客户提供正式用电手续来办理临电转正式电。",
+        "待客户正式电手续收集齐全提供给供电公司后，即发起销户新增流程，为客户正式电相关流程。对相关责任人进行批评教育，加强业扩流程培训，提升业务人员工作能力。该用户正式用电流程已归档（流程编号为：XX），原临时用电已销户（流程编号为：XX）。",
+        "公司原因",
+        null,
+        "2025-12-29 00:00:00",
+        "2026-01-05 00:00:00"
+      ]
+    },
+    {
+      "row": 34,
+      "values": [
+        null,
+        null,
+        "疑似临代正",
+        "无",
+        "无需整改",
+        "该用户用电性质为非工业建筑用电，用电容量2400千伏安。现场核实，目前该用户还在基建中，除建筑工地外，无其它可用电处，经现场检查无其它异常。",
+        null,
+        null,
+        null,
+        "2026-05-29 00:00:00",
+        "2026-06-05 00:00:00"
+      ]
+    },
+    {
+      "row": 35,
+      "values": [
+        null,
+        null,
+        "疑似临代正",
+        "无",
+        "无需整改",
+        "用户2018年1月5日立户， 经核实，现场实际用电性质为房屋建筑业用电，该项目前期停工停产，近期项目恢复生产，楼内多设备同时作业拉高日均用电时长，导致近三月电量之和大于容量*450小时情况。不存在私自转为正式用电问题、不存在违规转供电问题。用户及时续签临时供用电合同，上次合同续签时间为2025年04月01日，合同到期时间为2028年03月31日。",
+        null,
+        null,
+        null,
+        "2026-05-30 00:00:00",
+        "2026-06-06 00:00:00"
+      ]
+    },
+    {
+      "row": 36,
+      "values": [
+        null,
+        null,
+        "疑似临代正",
+        "无",
+        "无需整改",
+        "用户行业分类房屋建筑业，临时用电标志为装表临时用电。 经现场核实，该户现场为厂区基础建筑施工，仍为临时用电，受国内木材整体市场影响，目前项目施工已搁浅，现场已经停止施工，用电量为损耗电量，故与临时用电正常用电特征值不符，实际不存在临时用电代正式用电问题。",
+        null,
+        null,
+        null,
+        "2026-05-31 00:00:00",
+        "2026-06-07 00:00:00"
+      ]
+    },
+    {
+      "row": 37,
+      "values": [
+        null,
+        null,
+        "疑似临代正",
+        "无",
+        "无需整改",
+        " 经现场核实，该户现场为开发建设项目，仍为临时用电，目前施工已接近尾声，用电量较小，故与临时用电正常用电特征值不符，实际不存在临时用电代正式用电问题。",
+        null,
+        null,
+        null,
+        "2026-06-01 00:00:00",
+        "2026-06-08 00:00:00"
+      ]
+    },
+    {
+      "row": 38,
+      "values": [
+        null,
+        null,
+        "疑似临代正",
+        "无",
+        "无需整改",
+        "经稽查人员发现该户存在疑似临代正异常问题。具体问题表现为11月每天凌晨2:00-5：00有电量且三小时电量之和异常。经核实，该户近一年未用电，每月产生的电量为线、变损电量。故不存在凌晨还用电以及临代正问题。",
+        null,
+        null,
+        null,
+        "2026-06-02 00:00:00",
+        "2026-06-09 00:00:00"
+      ]
+    },
+    {
+      "row": 39,
+      "values": [
+        null,
+        null,
+        "疑似临代正",
+        "无",
+        "无需整改",
+        "经现场核实，该用户现场仍为临时施工用电，不存在临代正情况。经系统查询，该用户2025年09月电量409kWh、10月电量403kWh、11月电量403kWh，但该用户实际09月用电量为6kWh、10月、11月用电量为0kWh，其余均为有功变损电量。不符合临代正用电负荷特性。",
+        null,
+        null,
+        null,
+        "2026-06-03 00:00:00",
+        "2026-06-10 00:00:00"
+      ]
+    },
+    {
+      "row": 40,
+      "values": [
+        null,
+        null,
+        "疑似临代正",
+        "无",
+        "无需整改",
+        "经稽查人员发现该户存在疑似临代正异常问题。具体问题表现为11月每天凌晨2:00-5：00有电量且三小时电量之和异常。经核实该户现场正在施工，全天施工，故存在夜间用电情况，故该户不存在临代正的问题。",
+        null,
+        null,
+        null,
+        "2026-06-04 00:00:00",
+        "2026-06-11 00:00:00"
+      ]
+    },
+    {
+      "row": 41,
+      "values": [
+        null,
+        null,
+        "疑似临代正",
+        "有",
+        "整改中",
+        "2014年申请临时用电用于安置房建设，与6月28日送电。2017年该户擅自将该台用于临时施工变压器私自转供给居民正式用电。",
+        "我单位将继续做好与地产公司、政府管理部门的沟通工作，督促地产公司尽快完成正式电外部电源施工，积极推动正式电建设进度。",
+        "客户原因",
+        null,
+        "2026-06-05 00:00:00",
+        "2026-06-12 00:00:00"
+      ]
+    },
+    {
+      "row": 42,
+      "values": [
+        null,
+        null,
+        "疑似临代正",
+        "有",
+        "已整改",
+        "该户XX小区，因历史遗留因素，长期依靠临时电源供电，设备老旧、供电稳定性差，存在较大用电安全隐患。26年在政府部门的支持下，供电公司扛牢民生责任，紧盯目标节点，细化任务清单，各专业班组紧密联动，经过一个月昼夜接续攻坚，在多方共同协同努力之下，9月，小区居民及附属公用设施全部完成正式电投运。困扰小区多年的临时用电问题得到彻底根治，设备过载带来的安全隐患全部消除，小区整体供电质量实现质的提升。",
+        "目前该户已销户，销户流程编号为XX，流程已归档。",
+        "客户原因",
+        null,
+        "2026-06-06 00:00:00",
+        "2026-06-13 00:00:00"
+      ]
+    },
+    {
+      "row": 43,
+      "values": [
+        null,
+        null,
+        "临电逾期",
+        "有",
+        "已整改",
+        "经工作人员核查，该用户于2025年申请临时用电后，在2025年9月至2025年12月进行施工，2026年1月到10月均未用电。",
+        "已对该用户施工现场进行检查，该公司已全部撤离，工作人员已电话联系用户办理临时电销户，用户9月到供电所办理销户手续，现已完成销户。",
+        "客户原因",
+        null,
+        "2026-11-02 00:00:00",
+        "2026-11-09 00:00:00"
+      ]
+    },
+    {
+      "row": 44,
+      "values": [
+        null,
+        null,
+        "临电逾期",
+        "有",
+        "整改中",
+        "此户为土木工程建筑业临时用电，系统临电到期日期为2025.7.15，前期已通知到用户办理延期或正式电手续，但由于用户未能在临电到期前及时办理，导致系统临电超期，且正式电手续也未报装。根据规定应对用户进行终止供电，但因用户现场还有看门人员驻守，有用电需求，本着民生问题暂不对用户进行临电超期停电，待用户进行正式电报装后再将临电户进行销户，预计11月份完成。",
+        "根据规定应对用户进行终止供电，但因用户现场还有看门人员驻守，有照明用电需求，本着民生问题暂不对用户进行临电超期停电，待用户进行正式电报装后再将临电户进行销户。",
+        "客户原因",
+        null,
+        "2026-10-02 00:00:00",
+        "2026-10-09 00:00:00"
+      ]
+    },
+    {
+      "row": 45,
+      "values": [
+        null,
+        null,
+        "疑似临代正",
+        "无",
+        "无需整改",
+        "经核查，用户于2016年4月29日报装临时用电，用于商品楼基建用电，虽然已经超过三年，但后续用户还要建设小区附属设施，例如游泳馆、水上乐园等使用，用户已申请延期使用。根据新版《供电营业规则》第十四条规定，对基建工地、农田水利等非永久性用电，可以供给临时用电，临时用电期限一般不超过三年，如需办理延期的，应当在到期之前向供电企业提出申请，逾期不办理延期或永久性正式用电手续的，供电企业应当终止用电。用户已于到期前申请延期续签了临时供用电合同。",
+        null,
+        null,
+        null,
+        "2026-10-03 00:00:00",
+        "2026-10-10 00:00:00"
+      ]
+    },
+    {
+      "row": 46,
+      "values": [
+        null,
+        null,
+        "疑似临代正",
+        "有",
+        "已整改",
+        "该户2019年立户时为高压装表临时用电用户，该小区22年建设完成之后办理正式合表用电业务过程中，工作人员受理后仅通过普通改类流程修改了电价，装表临时用电标签并未修改，导致在系统中仍显示为“高压装表临时用电”。当前该户执行电价与现场实际用电性质相符，但该户临时用电标志仍为“装表临时用电”，目前无法整改，系统无相关流程将临时用电标签改为“非临时用电”，应将当前高压装表临时用电用户销户申请小区配套新装。",
+        "已改正式电",
+        "公司原因",
+        null,
+        "2026-10-04 00:00:00",
+        "2026-10-11 00:00:00"
+      ]
+    },
+    {
+      "row": 47,
+      "values": [
+        null,
+        null,
+        "疑似临代正",
+        "有",
+        "整改中",
+        "经现场核实为临代正。存在用电安全及长期供电保障隐患。由于该户系法人失联，暂时无法销户新装，非供电公司原因，实际有异常，当前正在整改中。",
+        "针对上述问题，公司已向政府提报小区临时用电安全隐患情况，并致函督促推进正式用电改造工作，全力推进小区临时用电转正式用电相关工作。",
+        "客户原因",
+        null,
+        "2026-10-05 00:00:00",
+        "2026-10-12 00:00:00"
+      ]
+    },
+    {
+      "row": 48,
+      "values": [
+        null,
+        null,
+        "疑似临代正",
+        "有",
+        "无法整改",
+        "用电检查人员对该户进行了现场检查，现场楼房及基础配套设施正在建设中，用电负荷为临时基建设备及施工人员生活用电。因非施工季节有留守施工人员生活用电及楼内零散施工用电造成非施工季节产生电量。",
+        "1、加大安全用电宣传力度，进行施工现场安全用电宣传，发放安全用电宣传页，增强留守人员及施工人员安全用电意识。 2、加大现场安全检查力度，对工人居住区域及零散施工现场加大安全检查力度，下发安全检查结果通知书，督导用户消除安全隐患，杜绝人身触电事故的发生。",
+        "客户原因",
+        null,
+        "2026-10-06 00:00:00",
+        "2026-10-13 00:00:00"
+      ]
+    },
+    {
+      "row": 49,
+      "values": [
+        null,
+        null,
+        "疑似临代正",
+        "无",
+        "无需整改",
+        "经现场核实，该户现场为居民住宅小区房屋建筑施工，仍为临时用电，目前施工已接近尾声，用电量较小，故与临时用电正常用电特征值不符，实际不存在临时用电代正式用电问题。",
+        null,
+        null,
+        null,
+        "2026-10-07 00:00:00",
+        "2026-10-14 00:00:00"
+      ]
+    },
+    {
+      "row": 50,
+      "values": [
+        null,
+        null,
+        "临电逾期",
+        "有",
+        "已整改",
+        "用户现场仍为基建施工临时用电，临电到期前未及时申请续期，导致临时用电逾期。已联系用户提交报装申请，将旧户销户，用户暂未提交资料。",
+        "已销户新装临时用电",
+        "客户原因",
+        null,
+        "2026-10-08 00:00:00",
+        "2026-10-15 00:00:00"
+      ]
+    },
+    {
+      "row": 51,
+      "values": [
+        null,
+        null,
+        "疑似临代正",
+        "无",
+        "无需整改",
+        "该用户临时用电已超3年，且近三月电量之和大于容量乘450小时。 经现场核实，基建工程尚未完工，受项目建设进度等客观因素影响，生产施工连续性要求高，用电负荷大，工程建设周期未完成，目前需继续维持临时用电。",
+        null,
+        null,
+        null,
+        "2026-10-09 00:00:00",
+        "2026-10-16 00:00:00"
+      ]
+    }
+  ],
+  "curves": [
+    {
+      "id": "commercial",
+      "label": "商业",
+      "capacityKva": 315,
+      "points": [
+        {
+          "time": "00:00—00:15",
+          "kwh": 6.537
+        },
+        {
+          "time": "00:15—00:30",
+          "kwh": 5.915
+        },
+        {
+          "time": "00:30—00:45",
+          "kwh": 6.337
+        },
+        {
+          "time": "00:45—01:00",
+          "kwh": 5.197
+        },
+        {
+          "time": "01:00—01:15",
+          "kwh": 5.63
+        },
+        {
+          "time": "01:15—01:30",
+          "kwh": 6.349
+        },
+        {
+          "time": "01:30—01:45",
+          "kwh": 5.91
+        },
+        {
+          "time": "01:45—02:00",
+          "kwh": 6.879
+        },
+        {
+          "time": "02:00—02:15",
+          "kwh": 6.204
+        },
+        {
+          "time": "02:15—02:30",
+          "kwh": 5.481
+        },
+        {
+          "time": "02:30—02:45",
+          "kwh": 6.032
+        },
+        {
+          "time": "02:45—03:00",
+          "kwh": 5.262
+        },
+        {
+          "time": "03:00—03:15",
+          "kwh": 6.112
+        },
+        {
+          "time": "03:15—03:30",
+          "kwh": 6.731
+        },
+        {
+          "time": "03:30—03:45",
+          "kwh": 6.008
+        },
+        {
+          "time": "03:45—04:00",
+          "kwh": 6.602
+        },
+        {
+          "time": "04:00—04:15",
+          "kwh": 5.676
+        },
+        {
+          "time": "04:15—04:30",
+          "kwh": 5.255
+        },
+        {
+          "time": "04:30—04:45",
+          "kwh": 6.166
+        },
+        {
+          "time": "04:45—05:00",
+          "kwh": 5.677
+        },
+        {
+          "time": "05:00—05:15",
+          "kwh": 6.575
+        },
+        {
+          "time": "05:15—05:30",
+          "kwh": 6.747
+        },
+        {
+          "time": "05:30—05:45",
+          "kwh": 5.699
+        },
+        {
+          "time": "05:45—06:00",
+          "kwh": 6.207
+        },
+        {
+          "time": "06:00—06:15",
+          "kwh": 5.481
+        },
+        {
+          "time": "06:15—06:30",
+          "kwh": 5.682
+        },
+        {
+          "time": "06:30—06:45",
+          "kwh": 7.029
+        },
+        {
+          "time": "06:45—07:00",
+          "kwh": 6.91
+        },
+        {
+          "time": "07:00—07:15",
+          "kwh": 8.451
+        },
+        {
+          "time": "07:15—07:30",
+          "kwh": 9.975
+        },
+        {
+          "time": "07:30—07:45",
+          "kwh": 12.224
+        },
+        {
+          "time": "07:45—08:00",
+          "kwh": 18.281
+        },
+        {
+          "time": "08:00—08:15",
+          "kwh": 24.715
+        },
+        {
+          "time": "08:15—08:30",
+          "kwh": 32.035
+        },
+        {
+          "time": "08:30—08:45",
+          "kwh": 38.303
+        },
+        {
+          "time": "08:45—09:00",
+          "kwh": 40.71
+        },
+        {
+          "time": "09:00—09:15",
+          "kwh": 42.917
+        },
+        {
+          "time": "09:15—09:30",
+          "kwh": 43.464
+        },
+        {
+          "time": "09:30—09:45",
+          "kwh": 43.313
+        },
+        {
+          "time": "09:45—10:00",
+          "kwh": 44.85
+        },
+        {
+          "time": "10:00—10:15",
+          "kwh": 44.871
+        },
+        {
+          "time": "10:15—10:30",
+          "kwh": 45.569
+        },
+        {
+          "time": "10:30—10:45",
+          "kwh": 46.363
+        },
+        {
+          "time": "10:45—11:00",
+          "kwh": 45.428
+        },
+        {
+          "time": "11:00—11:15",
+          "kwh": 46.186
+        },
+        {
+          "time": "11:15—11:30",
+          "kwh": 46.361
+        },
+        {
+          "time": "11:30—11:45",
+          "kwh": 46.575
+        },
+        {
+          "time": "11:45—12:00",
+          "kwh": 48.353
+        },
+        {
+          "time": "12:00—12:15",
+          "kwh": 48.244
+        },
+        {
+          "time": "12:15—12:30",
+          "kwh": 48.691
+        },
+        {
+          "time": "12:30—12:45",
+          "kwh": 49.029
+        },
+        {
+          "time": "12:45—13:00",
+          "kwh": 47.939
+        },
+        {
+          "time": "13:00—13:15",
+          "kwh": 48.744
+        },
+        {
+          "time": "13:15—13:30",
+          "kwh": 48.729
+        },
+        {
+          "time": "13:30—13:45",
+          "kwh": 48.563
+        },
+        {
+          "time": "13:45—14:00",
+          "kwh": 49.388
+        },
+        {
+          "time": "14:00—14:15",
+          "kwh": 48.05
+        },
+        {
+          "time": "14:15—14:30",
+          "kwh": 47.532
+        },
+        {
+          "time": "14:30—14:45",
+          "kwh": 47.115
+        },
+        {
+          "time": "14:45—15:00",
+          "kwh": 45.793
+        },
+        {
+          "time": "15:00—15:15",
+          "kwh": 46.542
+        },
+        {
+          "time": "15:15—15:30",
+          "kwh": 46.213
+        },
+        {
+          "time": "15:30—15:45",
+          "kwh": 45.719
+        },
+        {
+          "time": "15:45—16:00",
+          "kwh": 46.062
+        },
+        {
+          "time": "16:00—16:15",
+          "kwh": 44.521
+        },
+        {
+          "time": "16:15—16:30",
+          "kwh": 44.396
+        },
+        {
+          "time": "16:30—16:45",
+          "kwh": 44.547
+        },
+        {
+          "time": "16:45—17:00",
+          "kwh": 43.973
+        },
+        {
+          "time": "17:00—17:15",
+          "kwh": 45.187
+        },
+        {
+          "time": "17:15—17:30",
+          "kwh": 44.83
+        },
+        {
+          "time": "17:30—17:45",
+          "kwh": 44.318
+        },
+        {
+          "time": "17:45—18:00",
+          "kwh": 44.626
+        },
+        {
+          "time": "18:00—18:15",
+          "kwh": 43.363
+        },
+        {
+          "time": "18:15—18:30",
+          "kwh": 43.807
+        },
+        {
+          "time": "18:30—18:45",
+          "kwh": 44.163
+        },
+        {
+          "time": "18:45—19:00",
+          "kwh": 43.386
+        },
+        {
+          "time": "19:00—19:15",
+          "kwh": 43.561
+        },
+        {
+          "time": "19:15—19:30",
+          "kwh": 41.103
+        },
+        {
+          "time": "19:30—19:45",
+          "kwh": 37.505
+        },
+        {
+          "time": "19:45—20:00",
+          "kwh": 33.152
+        },
+        {
+          "time": "20:00—20:15",
+          "kwh": 26.111
+        },
+        {
+          "time": "20:15—20:30",
+          "kwh": 20.858
+        },
+        {
+          "time": "20:30—20:45",
+          "kwh": 16.528
+        },
+        {
+          "time": "20:45—21:00",
+          "kwh": 12.888
+        },
+        {
+          "time": "21:00—21:15",
+          "kwh": 11.854
+        },
+        {
+          "time": "21:15—21:30",
+          "kwh": 9.955
+        },
+        {
+          "time": "21:30—21:45",
+          "kwh": 9.255
+        },
+        {
+          "time": "21:45—22:00",
+          "kwh": 9.851
+        },
+        {
+          "time": "22:00—22:15",
+          "kwh": 9.245
+        },
+        {
+          "time": "22:15—22:30",
+          "kwh": 10.222
+        },
+        {
+          "time": "22:30—22:45",
+          "kwh": 10.233
+        },
+        {
+          "time": "22:45—23:00",
+          "kwh": 9.279
+        },
+        {
+          "time": "23:00—23:15",
+          "kwh": 9.761
+        },
+        {
+          "time": "23:15—23:30",
+          "kwh": 8.856
+        },
+        {
+          "time": "23:30—23:45",
+          "kwh": 9.087
+        },
+        {
+          "time": "23:45—24:00",
+          "kwh": 10.099
+        }
+      ]
+    },
+    {
+      "id": "residential",
+      "label": "居民",
+      "capacityKva": 315,
+      "points": [
+        {
+          "time": "00:00—00:15",
+          "kwh": 4.411
+        },
+        {
+          "time": "00:15—00:30",
+          "kwh": 3.789
+        },
+        {
+          "time": "00:30—00:45",
+          "kwh": 4.211
+        },
+        {
+          "time": "00:45—01:00",
+          "kwh": 3.071
+        },
+        {
+          "time": "01:00—01:15",
+          "kwh": 3.503
+        },
+        {
+          "time": "01:15—01:30",
+          "kwh": 4.223
+        },
+        {
+          "time": "01:30—01:45",
+          "kwh": 3.784
+        },
+        {
+          "time": "01:45—02:00",
+          "kwh": 4.752
+        },
+        {
+          "time": "02:00—02:15",
+          "kwh": 4.078
+        },
+        {
+          "time": "02:15—02:30",
+          "kwh": 3.355
+        },
+        {
+          "time": "02:30—02:45",
+          "kwh": 3.906
+        },
+        {
+          "time": "02:45—03:00",
+          "kwh": 3.138
+        },
+        {
+          "time": "03:00—03:15",
+          "kwh": 3.991
+        },
+        {
+          "time": "03:15—03:30",
+          "kwh": 4.617
+        },
+        {
+          "time": "03:30—03:45",
+          "kwh": 3.909
+        },
+        {
+          "time": "03:45—04:00",
+          "kwh": 4.534
+        },
+        {
+          "time": "04:00—04:15",
+          "kwh": 3.668
+        },
+        {
+          "time": "04:15—04:30",
+          "kwh": 3.357
+        },
+        {
+          "time": "04:30—04:45",
+          "kwh": 4.46
+        },
+        {
+          "time": "04:45—05:00",
+          "kwh": 4.287
+        },
+        {
+          "time": "05:00—05:15",
+          "kwh": 5.678
+        },
+        {
+          "time": "05:15—05:30",
+          "kwh": 6.573
+        },
+        {
+          "time": "05:30—05:45",
+          "kwh": 6.523
+        },
+        {
+          "time": "05:45—06:00",
+          "kwh": 8.321
+        },
+        {
+          "time": "06:00—06:15",
+          "kwh": 9.146
+        },
+        {
+          "time": "06:15—06:30",
+          "kwh": 11.055
+        },
+        {
+          "time": "06:30—06:45",
+          "kwh": 14.073
+        },
+        {
+          "time": "06:45—07:00",
+          "kwh": 15.282
+        },
+        {
+          "time": "07:00—07:15",
+          "kwh": 17.364
+        },
+        {
+          "time": "07:15—07:30",
+          "kwh": 18.029
+        },
+        {
+          "time": "07:30—07:45",
+          "kwh": 17.285
+        },
+        {
+          "time": "07:45—08:00",
+          "kwh": 17.7
+        },
+        {
+          "time": "08:00—08:15",
+          "kwh": 16.296
+        },
+        {
+          "time": "08:15—08:30",
+          "kwh": 15.277
+        },
+        {
+          "time": "08:30—08:45",
+          "kwh": 14.458
+        },
+        {
+          "time": "08:45—09:00",
+          "kwh": 11.642
+        },
+        {
+          "time": "09:00—09:15",
+          "kwh": 10.212
+        },
+        {
+          "time": "09:15—09:30",
+          "kwh": 8.25
+        },
+        {
+          "time": "09:30—09:45",
+          "kwh": 6.38
+        },
+        {
+          "time": "09:45—10:00",
+          "kwh": 6.781
+        },
+        {
+          "time": "10:00—10:15",
+          "kwh": 6.113
+        },
+        {
+          "time": "10:15—10:30",
+          "kwh": 6.474
+        },
+        {
+          "time": "10:30—10:45",
+          "kwh": 7.203
+        },
+        {
+          "time": "10:45—11:00",
+          "kwh": 6.404
+        },
+        {
+          "time": "11:00—11:15",
+          "kwh": 7.434
+        },
+        {
+          "time": "11:15—11:30",
+          "kwh": 7.953
+        },
+        {
+          "time": "11:30—11:45",
+          "kwh": 8.518
+        },
+        {
+          "time": "11:45—12:00",
+          "kwh": 10.592
+        },
+        {
+          "time": "12:00—12:15",
+          "kwh": 10.671
+        },
+        {
+          "time": "12:15—12:30",
+          "kwh": 11.156
+        },
+        {
+          "time": "12:30—12:45",
+          "kwh": 11.362
+        },
+        {
+          "time": "12:45—13:00",
+          "kwh": 9.974
+        },
+        {
+          "time": "13:00—13:15",
+          "kwh": 10.348
+        },
+        {
+          "time": "13:15—13:30",
+          "kwh": 9.817
+        },
+        {
+          "time": "13:30—13:45",
+          "kwh": 9.116
+        },
+        {
+          "time": "13:45—14:00",
+          "kwh": 9.45
+        },
+        {
+          "time": "14:00—14:15",
+          "kwh": 7.726
+        },
+        {
+          "time": "14:15—14:30",
+          "kwh": 6.972
+        },
+        {
+          "time": "14:30—14:45",
+          "kwh": 6.499
+        },
+        {
+          "time": "14:45—15:00",
+          "kwh": 5.314
+        },
+        {
+          "time": "15:00—15:15",
+          "kwh": 6.398
+        },
+        {
+          "time": "15:15—15:30",
+          "kwh": 6.597
+        },
+        {
+          "time": "15:30—15:45",
+          "kwh": 6.821
+        },
+        {
+          "time": "15:45—16:00",
+          "kwh": 8.068
+        },
+        {
+          "time": "16:00—16:15",
+          "kwh": 7.618
+        },
+        {
+          "time": "16:15—16:30",
+          "kwh": 8.77
+        },
+        {
+          "time": "16:30—16:45",
+          "kwh": 10.385
+        },
+        {
+          "time": "16:45—17:00",
+          "kwh": 11.456
+        },
+        {
+          "time": "17:00—17:15",
+          "kwh": 14.478
+        },
+        {
+          "time": "17:15—17:30",
+          "kwh": 16.068
+        },
+        {
+          "time": "17:30—17:45",
+          "kwh": 17.6
+        },
+        {
+          "time": "17:45—18:00",
+          "kwh": 19.997
+        },
+        {
+          "time": "18:00—18:15",
+          "kwh": 20.812
+        },
+        {
+          "time": "18:15—18:30",
+          "kwh": 23.271
+        },
+        {
+          "time": "18:30—18:45",
+          "kwh": 25.553
+        },
+        {
+          "time": "18:45—19:00",
+          "kwh": 26.646
+        },
+        {
+          "time": "19:00—19:15",
+          "kwh": 28.786
+        },
+        {
+          "time": "19:15—19:30",
+          "kwh": 28.721
+        },
+        {
+          "time": "19:30—19:45",
+          "kwh": 28.463
+        },
+        {
+          "time": "19:45—20:00",
+          "kwh": 28.816
+        },
+        {
+          "time": "20:00—20:15",
+          "kwh": 27.502
+        },
+        {
+          "time": "20:15—20:30",
+          "kwh": 27.622
+        },
+        {
+          "time": "20:30—20:45",
+          "kwh": 26.948
+        },
+        {
+          "time": "20:45—21:00",
+          "kwh": 24.941
+        },
+        {
+          "time": "21:00—21:15",
+          "kwh": 23.999
+        },
+        {
+          "time": "21:15—21:30",
+          "kwh": 21.248
+        },
+        {
+          "time": "21:30—21:45",
+          "kwh": 19.18
+        },
+        {
+          "time": "21:45—22:00",
+          "kwh": 18.152
+        },
+        {
+          "time": "22:00—22:15",
+          "kwh": 15.811
+        },
+        {
+          "time": "22:15—22:30",
+          "kwh": 15.037
+        },
+        {
+          "time": "22:30—22:45",
+          "kwh": 13.345
+        },
+        {
+          "time": "22:45—23:00",
+          "kwh": 10.791
+        },
+        {
+          "time": "23:00—23:15",
+          "kwh": 9.816
+        },
+        {
+          "time": "23:15—23:30",
+          "kwh": 7.63
+        },
+        {
+          "time": "23:30—23:45",
+          "kwh": 6.772
+        },
+        {
+          "time": "23:45—24:00",
+          "kwh": 6.893
+        }
+      ]
+    },
+    {
+      "id": "construction",
+      "label": "施工",
+      "capacityKva": 315,
+      "points": [
+        {
+          "time": "00:00—00:15",
+          "kwh": 0.897
+        },
+        {
+          "time": "00:15—00:30",
+          "kwh": 0.637
+        },
+        {
+          "time": "00:30—00:45",
+          "kwh": 0.768
+        },
+        {
+          "time": "00:45—01:00",
+          "kwh": 1.099
+        },
+        {
+          "time": "01:00—01:15",
+          "kwh": 0.821
+        },
+        {
+          "time": "01:15—01:30",
+          "kwh": 0.776
+        },
+        {
+          "time": "01:30—01:45",
+          "kwh": 0.64
+        },
+        {
+          "time": "01:45—02:00",
+          "kwh": 1.116
+        },
+        {
+          "time": "02:00—02:15",
+          "kwh": 0.322
+        },
+        {
+          "time": "02:15—02:30",
+          "kwh": 0.4
+        },
+        {
+          "time": "02:30—02:45",
+          "kwh": 0.285
+        },
+        {
+          "time": "02:45—03:00",
+          "kwh": 0.447
+        },
+        {
+          "time": "03:00—03:15",
+          "kwh": 0.302
+        },
+        {
+          "time": "03:15—03:30",
+          "kwh": 0.435
+        },
+        {
+          "time": "03:30—03:45",
+          "kwh": 0.287
+        },
+        {
+          "time": "03:45—04:00",
+          "kwh": 0.407
+        },
+        {
+          "time": "04:00—04:15",
+          "kwh": 0.358
+        },
+        {
+          "time": "04:15—04:30",
+          "kwh": 0.449
+        },
+        {
+          "time": "04:30—04:45",
+          "kwh": 0.314
+        },
+        {
+          "time": "04:45—05:00",
+          "kwh": 0.358
+        },
+        {
+          "time": "05:00—05:15",
+          "kwh": 0.918
+        },
+        {
+          "time": "05:15—05:30",
+          "kwh": 1.025
+        },
+        {
+          "time": "05:30—05:45",
+          "kwh": 0.79
+        },
+        {
+          "time": "05:45—06:00",
+          "kwh": 0.655
+        },
+        {
+          "time": "06:00—06:15",
+          "kwh": 4.531
+        },
+        {
+          "time": "06:15—06:30",
+          "kwh": 4.226
+        },
+        {
+          "time": "06:30—06:45",
+          "kwh": 4.355
+        },
+        {
+          "time": "06:45—07:00",
+          "kwh": 2.495
+        },
+        {
+          "time": "07:00—07:15",
+          "kwh": 4.437
+        },
+        {
+          "time": "07:15—07:30",
+          "kwh": 3.433
+        },
+        {
+          "time": "07:30—07:45",
+          "kwh": 5.024
+        },
+        {
+          "time": "07:45—08:00",
+          "kwh": 2.603
+        },
+        {
+          "time": "08:00—08:15",
+          "kwh": 17.556
+        },
+        {
+          "time": "08:15—08:30",
+          "kwh": 21.052
+        },
+        {
+          "time": "08:30—08:45",
+          "kwh": 28.475
+        },
+        {
+          "time": "08:45—09:00",
+          "kwh": 20.888
+        },
+        {
+          "time": "09:00—09:15",
+          "kwh": 7.764
+        },
+        {
+          "time": "09:15—09:30",
+          "kwh": 4.052
+        },
+        {
+          "time": "09:30—09:45",
+          "kwh": 0.354
+        },
+        {
+          "time": "09:45—10:00",
+          "kwh": 50.032
+        },
+        {
+          "time": "10:00—10:15",
+          "kwh": 47.811
+        },
+        {
+          "time": "10:15—10:30",
+          "kwh": 50.956
+        },
+        {
+          "time": "10:30—10:45",
+          "kwh": 27.712
+        },
+        {
+          "time": "10:45—11:00",
+          "kwh": 17.512
+        },
+        {
+          "time": "11:00—11:15",
+          "kwh": 20.301
+        },
+        {
+          "time": "11:15—11:30",
+          "kwh": 2.679
+        },
+        {
+          "time": "11:30—11:45",
+          "kwh": 0.841
+        },
+        {
+          "time": "11:45—12:00",
+          "kwh": 11.333
+        },
+        {
+          "time": "12:00—12:15",
+          "kwh": 1.703
+        },
+        {
+          "time": "12:15—12:30",
+          "kwh": 1.836
+        },
+        {
+          "time": "12:30—12:45",
+          "kwh": 1.928
+        },
+        {
+          "time": "12:45—13:00",
+          "kwh": 2.712
+        },
+        {
+          "time": "13:00—13:15",
+          "kwh": 46.941
+        },
+        {
+          "time": "13:15—13:30",
+          "kwh": 47.283
+        },
+        {
+          "time": "13:30—13:45",
+          "kwh": 47.342
+        },
+        {
+          "time": "13:45—14:00",
+          "kwh": 13.443
+        },
+        {
+          "time": "14:00—14:15",
+          "kwh": 5.715
+        },
+        {
+          "time": "14:15—14:30",
+          "kwh": 20.474
+        },
+        {
+          "time": "14:30—14:45",
+          "kwh": 20.665
+        },
+        {
+          "time": "14:45—15:00",
+          "kwh": 13.793
+        },
+        {
+          "time": "15:00—15:15",
+          "kwh": 23.063
+        },
+        {
+          "time": "15:15—15:30",
+          "kwh": 23.598
+        },
+        {
+          "time": "15:30—15:45",
+          "kwh": 22.485
+        },
+        {
+          "time": "15:45—16:00",
+          "kwh": 11.955
+        },
+        {
+          "time": "16:00—16:15",
+          "kwh": 1.799
+        },
+        {
+          "time": "16:15—16:30",
+          "kwh": 44.896
+        },
+        {
+          "time": "16:30—16:45",
+          "kwh": 47.287
+        },
+        {
+          "time": "16:45—17:00",
+          "kwh": 43.687
+        },
+        {
+          "time": "17:00—17:15",
+          "kwh": 26.961
+        },
+        {
+          "time": "17:15—17:30",
+          "kwh": 24.657
+        },
+        {
+          "time": "17:30—17:45",
+          "kwh": 21.031
+        },
+        {
+          "time": "17:45—18:00",
+          "kwh": 23.828
+        },
+        {
+          "time": "18:00—18:15",
+          "kwh": 11.748
+        },
+        {
+          "time": "18:15—18:30",
+          "kwh": 7.031
+        },
+        {
+          "time": "18:30—18:45",
+          "kwh": 6.302
+        },
+        {
+          "time": "18:45—19:00",
+          "kwh": 5.261
+        },
+        {
+          "time": "19:00—19:15",
+          "kwh": 12.036
+        },
+        {
+          "time": "19:15—19:30",
+          "kwh": 5.247
+        },
+        {
+          "time": "19:30—19:45",
+          "kwh": 8.17
+        },
+        {
+          "time": "19:45—20:00",
+          "kwh": 4.28
+        },
+        {
+          "time": "20:00—20:15",
+          "kwh": 1.095
+        },
+        {
+          "time": "20:15—20:30",
+          "kwh": 0.662
+        },
+        {
+          "time": "20:30—20:45",
+          "kwh": 0.968
+        },
+        {
+          "time": "20:45—21:00",
+          "kwh": 0.572
+        },
+        {
+          "time": "21:00—21:15",
+          "kwh": 0.978
+        },
+        {
+          "time": "21:15—21:30",
+          "kwh": 0.831
+        },
+        {
+          "time": "21:30—21:45",
+          "kwh": 1.014
+        },
+        {
+          "time": "21:45—22:00",
+          "kwh": 0.633
+        },
+        {
+          "time": "22:00—22:15",
+          "kwh": 0.83
+        },
+        {
+          "time": "22:15—22:30",
+          "kwh": 0.962
+        },
+        {
+          "time": "22:30—22:45",
+          "kwh": 0.982
+        },
+        {
+          "time": "22:45—23:00",
+          "kwh": 0.759
+        },
+        {
+          "time": "23:00—23:15",
+          "kwh": 0.688
+        },
+        {
+          "time": "23:15—23:30",
+          "kwh": 1.026
+        },
+        {
+          "time": "23:30—23:45",
+          "kwh": 0.877
+        },
+        {
+          "time": "23:45—24:00",
+          "kwh": 0.908
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+缺少与最新问题匹配的成功查询。异常分布和筛选使用query_anomalies；评分解释用get_customer_detail(sections包含risk)，批量评分排序用query_anomalies(sortBy=risk)；电量/曲线用get_customer_detail(sections包含load)；工单原因用query_work_orders，反馈改进加includeFeedback=true；草稿用generate_inspection_drafts。仅查基础详情不能代替评分或曲线证据。范围不清先追问；覆盖不足用get_investigation_reference(kind=scope)确认后说明缺口，不得编造。

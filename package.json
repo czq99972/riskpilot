@@ -1,0 +1,30 @@
+{
+  "name": "riskpilot",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun run build && bun --watch server/index.ts",
+    "start": "bun run build && bun server/index.ts",
+    "build": "bun scripts/build.ts",
+    "check": "tsc --noEmit",
+    "test": "bun test tests",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "import:evidence": "bun scripts/import-evidence.ts"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-markdown": "^10.0.0",
+    "remark-gfm": "^4.0.0",
+    "lucide-react": "^0.468.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "prettier": "^3.10.1",
+    "typescript": "^5.7.0"
+  }
+}
